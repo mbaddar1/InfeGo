@@ -151,6 +151,7 @@ back to the repo and its `infego reproduce` command.
 - [Semantic search on one GPU: embeddings, rerankers and the latency budget](docs/articles/backlog/semantic-search-on-one-gpu.md)
 - [Voice AI under 800 ms: profiling an ASR → LLM → TTS turn](docs/articles/backlog/voice-ai-turn-latency.md)
 - [Structured extraction at scale: constrained decoding, throughput and accuracy](docs/articles/backlog/structured-extraction-at-scale.md)
+- [Tensor-train compression + distillation: does it make LLM inference faster?](docs/articles/backlog/tensor-train-compression-and-distillation.md)
 
 ## Work items
 
@@ -173,7 +174,7 @@ Phase 1 covers it.
 | 2. KV cache, PagedAttention, prefix caching | Article 02 | Prefix caching: add a section to 02 or measure it in the chat / RAG workload |
 | 3. Static, dynamic and continuous batching | Article 03 | — |
 | 4. MQA / GQA, FlashAttention | Article 01 (GQA in the forward pass), article 05 (Flash-style kernel) | — |
-| 5. Quantization, 2:4 sparsity, distillation | Article 04 (quantization) | Sparsity and distillation not covered; Phase 2 candidates |
+| 5. Quantization, 2:4 sparsity, distillation | Article 04 (quantization) | Sparsity not covered; distillation (with low-rank tensor-train compression) is in the [Phase 2 backlog](docs/articles/backlog/tensor-train-compression-and-distillation.md) |
 | 6. Speculative decoding | Article 06 | — |
 | 7. Tensor / pipeline parallelism, prefill-decode disaggregation | Not covered (single-GPU focus) | Explain briefly in article 07 why it is out of scope on one GPU |
 
@@ -181,7 +182,8 @@ Phase 1 covers it.
 - [ ] Read the roadmap and both companion reads
 - [ ] Write a one-paragraph note per step: what it is, which article covers it, open questions
 - [ ] Decide where prefix caching goes (article 02 or the chat / RAG workload)
-- [ ] Add sparsity and distillation to the Phase 2 backlog if still relevant after reading
+- [x] Add distillation to the Phase 2 backlog (with tensor-train compression)
+- [ ] Add sparsity to the Phase 2 backlog if still relevant after reading
 
 ### 0. Setup: harness and package skeleton (week 0)
 
