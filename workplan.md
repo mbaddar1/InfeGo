@@ -45,6 +45,9 @@ it and is the seed of `infego bench` and the Phase 2 planner.
 
 ### Schedule
 
+Topics follow what production inference teams hire for; see
+[market signals](docs/market-signals.md).
+
 | Week | Dates | Article | Built from scratch in `nanoinfer` | Validated against |
 |------|-------|---------|-----------------------------------|-------------------|
 | 0 | Dec 1–7 | (setup) | Benchmark harness (`infego/bench`): CUDA-event timing, warmup, p50/p95/p99, peak memory, environment capture, JSON result schema; `infego reproduce` CLI; CI; `pyproject.toml` | `torch.cuda.Event` / Nsight on a plain matmul |
