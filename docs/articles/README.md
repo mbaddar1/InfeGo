@@ -28,5 +28,6 @@ decode, which were separate stubs before.
 - [Semantic Search on One GPU: Embeddings, Rerankers and the Latency Budget](backlog/semantic-search-on-one-gpu.md)
 - [Voice AI Under 800 ms: Profiling an ASR → LLM → TTS Turn](backlog/voice-ai-turn-latency.md)
 - [Structured Extraction at Scale: Constrained Decoding, Throughput and Accuracy](backlog/structured-extraction-at-scale.md)
+- [Tensor-Train Compression + Distillation: Does It Actually Make LLM Inference Faster?](backlog/tensor-train-compression-and-distillation.md)
 
 New articles use the next number: `NN-short-title.md`.
